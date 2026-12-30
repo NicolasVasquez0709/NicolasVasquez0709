@@ -1,4 +1,4 @@
-### 🚀 **BIENVENIDO A MI MUNDO DIGITAL!** 🌟🔥💻
+BIENVENIDO 
 
 
 <hr style="border: 2px solid #FF5733;">
